@@ -26,14 +26,14 @@ Solutions are synced from LeetCode using **LeetHub 3.0**. The progress summary b
 <!-- LEETCODE_PROGRESS_START -->
 ## Progress
 
-**131 solutions tracked**
+**132 solutions tracked**
 
 | Difficulty | Problems | Share | Distribution |
 |---|---:|---:|---|
-| Easy | 47 | 35.9% | `██████░░░░░░░░░░` |
-| Medium | 62 | 47.3% | `████████░░░░░░░░` |
-| Hard | 22 | 16.8% | `███░░░░░░░░░░░░░` |
-| **Total** | **131** | **100.0%** | `████████████████` |
+| Easy | 47 | 35.6% | `██████░░░░░░░░░░` |
+| Medium | 62 | 47.0% | `████████░░░░░░░░` |
+| Hard | 23 | 17.4% | `███░░░░░░░░░░░░░` |
+| **Total** | **132** | **100.0%** | `████████████████` |
 
 Counts are recalculated automatically from solution files in this repository whenever LeetHub pushes a problem. They reflect repository contents, not a live count from your LeetCode account.
 <!-- LEETCODE_PROGRESS_END -->
